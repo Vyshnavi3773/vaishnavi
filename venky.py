@@ -1,0 +1,1 @@
+"""In python,you don't need to declare a variable before assigning a value - the declaration happens automatically when you assign it"""
